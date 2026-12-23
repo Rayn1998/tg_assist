@@ -1,0 +1,10 @@
+node_modules/
+out/
+dist/
+.DS_Store
+*.log
+*.session
+*.session-journal
+readme.md
+.env
+readme.md
